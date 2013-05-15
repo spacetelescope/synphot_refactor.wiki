@@ -1,4 +1,3 @@
-
 * fork pysynphot from existing svn astrolib repository and import into github (complete)
 * port and curation of existing pysynphot test suite (1 FTE week)
   - modify pysynphot to use astropy installation infrastructure
