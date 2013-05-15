@@ -1,4 +1,7 @@
-# Roadmap for inclusion of pysynphot in astropy
+
+## Roadmap for inclusion of pysynphot in astropy
+
+* fork pysynphot from existing svn astrolib repository and import into github (complete)
 * modification of pysynphot to use astropy installation mechanism (1 FTE day)
 * port and curation of existing pysynphot test suite (1 FTE week)
   - separate STScI interface specific tests from lower level unit tests
