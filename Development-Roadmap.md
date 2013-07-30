@@ -1,5 +1,5 @@
 * fork pysynphot from existing svn astrolib repository and import into github (complete)
-* port and curation of existing pysynphot test suite [Target Date May 31]
+* port and curation of existing pysynphot test suite (ongoing)
   - modify pysynphot to use astropy installation infrastructure
   - separate STScI interface specific tests from lower level unit tests
   - augment the existing test suite 
