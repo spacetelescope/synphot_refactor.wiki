@@ -1,3 +1,10 @@
+## New Roadmap ##
+
+* Do some magic
+* Deploy for STScI ETC use [TARGET DATE: Spring 2014]
+
+## Original Roadmap ##
+
 * fork pysynphot from existing svn astrolib repository and import into github (complete)
 * port and curation of existing pysynphot test suite (ongoing)
   - modify pysynphot to use astropy installation infrastructure
