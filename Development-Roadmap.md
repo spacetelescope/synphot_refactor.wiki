@@ -1,6 +1,17 @@
 **New Roadmap**
 
-* Do some magic
+* Port to Python 3 (complete)
+* Use `astropy.io` (complete)
+* Use `astropy.units` (complete)
+* Use astropy models [TARGET DATE: Nov 1]
+* API discussion and requirements gathering 
+* Add magnitude class to `astropy`
+* Refactor `stsynphot` to be compatible
+* Complete units tests for `stsynphot` [TARGET DATE: Jan 15, 2014]
+* New graph system
+* API design and implementation
+* Merge into astropy core (complete docs)
+* API review and test
 * Deploy for STScI ETC use [TARGET DATE: Spring 2014]
 
 **Original Roadmap**
