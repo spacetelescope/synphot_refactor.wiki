@@ -3,7 +3,7 @@
 * Port to Python 3 (complete)
 * Use `astropy.io` (complete)
 * Use `astropy.units` (complete)
-* Use astropy models [TARGET DATE: Nov 1]
+* Use `astropy.modeling` (completed on Oct 29, 2013)
 * API discussion and requirements gathering 
 * Add magnitude class to `astropy`
 * Refactor `stsynphot` to be compatible
