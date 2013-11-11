@@ -1,7 +1,7 @@
 ## URL information
 
 * SVN: http://subversion.assembla.com/svn/astrolib/trunk/pysynphot/
-* TRAC: http://trac.assembla.com/astrolib/
+* TRAC: http://trac.assembla.com/astrolib/browser/trunk/pysynphot/
 
 ## IRAF SYNPHOT
 
