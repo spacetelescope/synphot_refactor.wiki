@@ -7,7 +7,7 @@
 * API discussion and requirements gathering 
 * Add magnitude class to `astropy`
 * Refactor `stsynphot` to be compatible (completed on Dec 9, 2013)
-* Complete units tests for `stsynphot` [TARGET DATE: Jan 15, 2014] (completed on Dec 9, 2013)
+* Complete units tests for `stsynphot` (TARGET DATE: Jan 15, 2014) (completed on Dec 9, 2013)
 * New graph system
 * API design and implementation
 * Merge into astropy core (complete docs)
