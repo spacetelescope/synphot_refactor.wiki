@@ -2,8 +2,8 @@
 
 * GitHub
 * PyPI (bot picks up from GitHub release)
-* astroconda
 * conda-forge (bot picks up from PyPI)
+* astroconda
 * Zenodo
 
 # How to release on GitHub
