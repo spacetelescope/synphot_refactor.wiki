@@ -26,11 +26,14 @@ There are some old release branches but this package is low-traffic enough that 
 14. `gpg --detach-sign -a dist/*.tar.gz` (requires GPG to be set up)
 15. `twine check dist/*`
 16. `twine upload dist/*.tar.gz*` (requires write access to PyPI package area)
-17. Upload `dist/*.tar.gz` to Zenodo (requires write access to Zenodo page)
-18. `git checkout master`
-19. Add change log entry for next release, add, and commit.
-20. `git push origin master`
-21. Edit release tag on GitHub to add change log
+17. `git checkout master`
+18. Add change log entry for next release, add, and commit.
+19. `git push origin master`
+20. `git checkout stable`
+21. `git reset --hard <version>`
+22. `git push <remote> stable --force`
+23. Edit release tag on GitHub to add change log
+24. Upload `dist/*.tar.gz` to Zenodo (requires write access to Zenodo page)
 
 # Other release outlets
 
