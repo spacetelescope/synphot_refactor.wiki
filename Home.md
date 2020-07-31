@@ -16,17 +16,21 @@ There are some old release branches but this package is low-traffic enough that 
 4. Make sure you are on the branch that you intend to release from
 5. Check `git status` (must be clean) and `git log` (must contain correct history)
 6. `git clean -xdf`
-7. `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"` (replace `X.Y.Z` with real version number)
-8. `git checkout X.Y.Z`
-9. `umask 0022`
-10. `chmod -R a+Xr .`
-11. `python -m pep517.build --source .`
-12. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
-13. `gpg --detach-sign -a dist/*.tar.gz` (requires GPG to be set up)
-14. `twine check dist/*`
-15. `twine upload dist/*.tar.gz*` (requires write access to PyPI package area)
-16. Upload `dist/*.tar.gz` to Zenodo (requires write access to Zenodo page)
-17. Edit release tag on GitHub to add change log
+7. Finalize change log for release, add, and commit.
+8. `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"` (replace `X.Y.Z` with real version number)
+9. `git checkout X.Y.Z`
+10. `umask 0022`
+11. `chmod -R a+Xr .`
+12. `python -m pep517.build --source .`
+13. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
+14. `git checkout master`
+15. Add change log entry for next release, add, and commit.
+16. `git push origin master`
+17. `gpg --detach-sign -a dist/*.tar.gz` (requires GPG to be set up)
+18. `twine check dist/*`
+19. `twine upload dist/*.tar.gz*` (requires write access to PyPI package area)
+20. Upload `dist/*.tar.gz` to Zenodo (requires write access to Zenodo page)
+21. Edit release tag on GitHub to add change log
 
 # Other release outlets
 
