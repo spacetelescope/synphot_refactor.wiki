@@ -6,7 +6,7 @@
 * astroconda
 * Zenodo
 
-# How to release on GitHub, PyPI, and Zenodo
+# How to release on GitHub
 
 There are some old release branches but this package is low-traffic enough that we stopped using release branches.
 
