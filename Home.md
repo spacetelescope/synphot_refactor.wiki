@@ -1,7 +1,7 @@
 # Where to release
 
 * GitHub
-* PyPI (bot picks up from GitHub release)
+* PyPI (Actions picks up from GitHub release)
 * conda-forge (bot picks up from PyPI)
 * astroconda
 * Zenodo
