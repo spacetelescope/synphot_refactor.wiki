@@ -19,10 +19,7 @@ There are some old release branches but this package is low-traffic enough that 
 8. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
 9. Add new change log entry for next release, add, and commit it.
 10. `git push <remote> master`
-11. `git checkout stable`
-12. `git reset --hard <version>`
-13. `git push <remote> stable --force`
-14. Edit release tag on GitHub to add change log and publish release.
+11. Edit release tag on GitHub to add change log and publish release.
 
 # How to release on PyPI
 
